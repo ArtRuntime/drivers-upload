@@ -4,8 +4,8 @@ window.REPO_FILES = [
     "name": "app-release.apk",
     "path": "app-release.apk",
     "folder": "Root",
-    "size": 12900191,
-    "lastModified": "2026-11-24T12:18:36.963Z"
+    "size": 12892607,
+    "lastModified": "2026-12-20T15:26:40.429Z"
   },
   {
     "name": "module.zip",
@@ -18,8 +18,8 @@ window.REPO_FILES = [
     "name": "sock64",
     "path": "sock64",
     "folder": "Root",
-    "size": 616352,
-    "lastModified": "2026-11-24T12:19:22.229Z"
+    "size": 589136,
+    "lastModified": "2026-12-20T15:24:57.281Z"
   },
   {
     "name": "wanbai.kpm",
