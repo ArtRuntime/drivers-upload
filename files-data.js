@@ -5,7 +5,7 @@ window.REPO_FILES = [
     "path": "app-release.apk",
     "folder": "Root",
     "size": 12912561,
-    "lastModified": "2026-12-21T13:06:23.737Z"
+    "lastModified": "2026-12-21T13:33:44.955Z"
   },
   {
     "name": "module.zip",
@@ -19,7 +19,7 @@ window.REPO_FILES = [
     "path": "sock64",
     "folder": "Root",
     "size": 636080,
-    "lastModified": "2026-12-21T13:05:27.901Z"
+    "lastModified": "2026-12-21T13:35:41.937Z"
   },
   {
     "name": "wanbai.kpm",
@@ -326,119 +326,126 @@ window.REPO_FILES = [
     "name": "4.14.117.ko",
     "path": "ZL-Drivers/4.14.117.ko",
     "folder": "ZL-Drivers",
-    "size": 335856,
-    "lastModified": "2026-10-17T20:15:20.815Z"
+    "size": 379712,
+    "lastModified": "2026-12-21T13:26:57.174Z"
   },
   {
     "name": "4.14.180.ko",
     "path": "ZL-Drivers/4.14.180.ko",
     "folder": "ZL-Drivers",
-    "size": 335856,
-    "lastModified": "2026-10-17T20:15:25.905Z"
+    "size": 379712,
+    "lastModified": "2026-12-21T13:27:01.522Z"
   },
   {
     "name": "4.14.186.ko",
     "path": "ZL-Drivers/4.14.186.ko",
     "folder": "ZL-Drivers",
-    "size": 335856,
-    "lastModified": "2026-10-17T20:15:30.618Z"
+    "size": 379712,
+    "lastModified": "2026-12-21T13:27:05.671Z"
   },
   {
     "name": "4.14.357-Aqua.ko",
     "path": "ZL-Drivers/4.14.357-Aqua.ko",
     "folder": "ZL-Drivers",
-    "size": 21104,
-    "lastModified": "2026-10-21T16:30:49.280Z"
+    "size": 53096,
+    "lastModified": "2026-12-21T13:25:42.764Z"
   },
   {
     "name": "4.19.113.ko",
     "path": "ZL-Drivers/4.19.113.ko",
     "folder": "ZL-Drivers",
-    "size": 424000,
-    "lastModified": "2026-10-02T06:25:38.959Z"
+    "size": 530624,
+    "lastModified": "2026-12-21T13:27:12.572Z"
   },
   {
     "name": "4.19.157.ko",
     "path": "ZL-Drivers/4.19.157.ko",
     "folder": "ZL-Drivers",
-    "size": 445352,
-    "lastModified": "2026-10-17T20:15:41.870Z"
+    "size": 530624,
+    "lastModified": "2026-12-21T13:27:15.909Z"
   },
   {
     "name": "4.19.191.ko",
     "path": "ZL-Drivers/4.19.191.ko",
     "folder": "ZL-Drivers",
-    "size": 445352,
-    "lastModified": "2026-10-17T20:15:45.203Z"
+    "size": 530624,
+    "lastModified": "2026-12-21T13:27:19.153Z"
   },
   {
     "name": "4.19.81.ko",
     "path": "ZL-Drivers/4.19.81.ko",
     "folder": "ZL-Drivers",
-    "size": 445352,
-    "lastModified": "2026-10-17T20:15:34.598Z"
+    "size": 530624,
+    "lastModified": "2026-12-21T13:27:09.270Z"
   },
   {
     "name": "4.9.186.ko",
     "path": "ZL-Drivers/4.9.186.ko",
     "folder": "ZL-Drivers",
     "size": 207576,
-    "lastModified": "2026-10-17T20:15:15.527Z"
+    "lastModified": "2026-12-21T13:26:51.969Z"
   },
   {
     "name": "5.10-Pixel.ko",
     "path": "ZL-Drivers/5.10-Pixel.ko",
     "folder": "ZL-Drivers",
-    "size": 663320,
-    "lastModified": "2026-10-17T20:16:15.786Z"
+    "size": 805032,
+    "lastModified": "2026-12-21T13:27:40.947Z"
+  },
+  {
+    "name": "5.10.168.ko",
+    "path": "ZL-Drivers/5.10.168.ko",
+    "folder": "ZL-Drivers",
+    "size": 805032,
+    "lastModified": "2026-12-21T13:27:32.973Z"
   },
   {
     "name": "5.10.ko",
     "path": "ZL-Drivers/5.10.ko",
     "folder": "ZL-Drivers",
-    "size": 571088,
-    "lastModified": "2026-10-18T17:56:26.977Z"
+    "size": 805032,
+    "lastModified": "2026-12-21T13:27:48.541Z"
   },
   {
     "name": "5.15.ko",
     "path": "ZL-Drivers/5.15.ko",
     "folder": "ZL-Drivers",
-    "size": 573160,
-    "lastModified": "2026-10-02T06:25:38.967Z"
+    "size": 680768,
+    "lastModified": "2026-12-21T13:27:56.462Z"
   },
   {
     "name": "5.4.236.ko",
     "path": "ZL-Drivers/5.4.236.ko",
     "folder": "ZL-Drivers",
-    "size": 533200,
-    "lastModified": "2026-10-17T20:15:49.166Z"
+    "size": 638912,
+    "lastModified": "2026-12-21T13:27:22.988Z"
   },
   {
     "name": "5.4.ko",
     "path": "ZL-Drivers/5.4.ko",
     "folder": "ZL-Drivers",
-    "size": 533200,
-    "lastModified": "2026-10-17T20:15:47.210Z"
+    "size": 638912,
+    "lastModified": "2026-12-21T13:27:21.048Z"
   },
   {
     "name": "6.1.ko",
     "path": "ZL-Drivers/6.1.ko",
     "folder": "ZL-Drivers",
-    "size": 519576,
-    "lastModified": "2026-10-02T06:25:38.976Z"
+    "size": 629584,
+    "lastModified": "2026-12-21T13:28:03.763Z"
   },
   {
     "name": "6.12.ko",
     "path": "ZL-Drivers/6.12.ko",
     "folder": "ZL-Drivers",
-    "size": 368392,
-    "lastModified": "2026-10-02T06:25:38.977Z"
+    "size": 420472,
+    "lastModified": "2026-12-21T13:28:11.084Z"
   },
   {
     "name": "6.6.ko",
     "path": "ZL-Drivers/6.6.ko",
     "folder": "ZL-Drivers",
-    "size": 338528,
-    "lastModified": "2026-10-02T06:25:38.979Z"
+    "size": 385320,
+    "lastModified": "2026-12-21T13:28:08.808Z"
   }
 ];
